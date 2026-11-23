@@ -1,8 +1,8 @@
 # Supply Radar — Weekly Sourcing Brief
-*Scored quarter: FY2027 FQ1 · predictions for FY2027 FQ2 · generated 16 Nov 2026*
+*Scored quarter: FY2027 FQ1 · predictions for FY2027 FQ2 · generated 23 Nov 2026*
 
 ## Headline
-Of 510 active suppliers, **34 are at critical risk** of a sharp supply drop next quarter and 231 at moderate risk (model AUC 0.703). Top-5 supplier dependency is 51.4% (was 88.5% in FY2021).
+Of 510 active suppliers, **39 are at critical risk** of a sharp supply drop next quarter and 232 at moderate risk (model AUC 0.702). Top-5 supplier dependency is 51.4% (was 88.5% in FY2021).
 
 ## Act this week — critical decline risks
 
@@ -36,22 +36,22 @@ Of 510 active suppliers, **34 are at critical risk** of a sharp supply drop next
    - Expected next quarter: 1 MT (vs 5 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**7. Sujaatha Exim** (Madurai) — risk 82%
+**7. Sujaatha Exim** (Madurai) — risk 83%
    - Why: supplied nothing last quarter after averaging 8 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 3 MT (vs 8 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**8. Sai Marketing** (Madurai) — risk 82%
+**8. Sai Marketing** (Madurai) — risk 83%
    - Why: supplied nothing last quarter after averaging 5 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 2 MT (vs 5 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**9. Sun Fiber** (Madurai) — risk 82%
+**9. Sun Fiber** (Madurai) — risk 83%
    - Why: supplied nothing last quarter after averaging 4 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 1 MT (vs 4 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**10. Karuppusamy Coir Industries** (Madurai) — risk 82%
+**10. Karuppusamy Coir Industries** (Madurai) — risk 83%
    - Why: supplied nothing last quarter after averaging 5 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 2 MT (vs 5 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
@@ -66,11 +66,11 @@ Of 510 active suppliers, **34 are at critical risk** of a sharp supply drop next
 
 ## Monsoon outlook — next 16 days (live forecast)
 
-- **Kangeyam**: 77.1 mm forecast (normal 76.8 mm, 1.0×) — near normal.
-- **Madurai**: 74.3 mm forecast (normal 82.3 mm, 0.9×) — near normal.
-- **Peravurani**: 92.6 mm forecast (normal 113.7 mm, 0.81×) — near normal.
-- **Pollachi**: 47.2 mm forecast (normal 72.0 mm, 0.66×) — dry spell — production should run freely.
-- **Salem**: 23.4 mm forecast (normal 61.5 mm, 0.38×) — dry spell — production should run freely.
+- **Peravurani**: 127.7 mm forecast (normal 88.0 mm, 1.45×) — heavy rain — expect wet-coir and drying delays.
+- **Madurai**: 84.3 mm forecast (normal 61.3 mm, 1.37×) — heavy rain — expect wet-coir and drying delays.
+- **Salem**: 57.5 mm forecast (normal 44.0 mm, 1.31×) — heavy rain — expect wet-coir and drying delays.
+- **Kangeyam**: 68.0 mm forecast (normal 54.7 mm, 1.24×) — near normal.
+- **Pollachi**: 65.7 mm forecast (normal 53.3 mm, 1.23×) — near normal.
 
 ---
 *Every flagged item needs an owner, root cause and resolution date. Forecast model: seasonal_naive (WAPE 72.1%).*
