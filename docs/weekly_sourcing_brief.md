@@ -1,57 +1,57 @@
 # Supply Radar — Weekly Sourcing Brief
-*Scored quarter: FY2027 FQ1 · predictions for FY2027 FQ2 · generated 14 Dec 2026*
+*Scored quarter: FY2027 FQ1 · predictions for FY2027 FQ2 · generated 21 Dec 2026*
 
 ## Headline
-Of 510 active suppliers, **40 are at critical risk** of a sharp supply drop next quarter and 152 at moderate risk (model AUC 0.736). Top-5 supplier dependency is 51.4% (was 88.5% in FY2021).
+Of 510 active suppliers, **31 are at critical risk** of a sharp supply drop next quarter and 160 at moderate risk (model AUC 0.703). Top-5 supplier dependency is 51.4% (was 88.5% in FY2021).
 
 ## Act this week — critical decline risks
 
-**1. Krishna Coir** (Pollachi) — risk 88%
+**1. Krishna Coir** (Pollachi) — risk 83%
    - Why: supplied nothing last quarter after averaging 12 MT/quarter; we take none of its output — possible competitor capture or pause.
-   - Expected next quarter: 3 MT (vs 12 MT normal).
+   - Expected next quarter: 4 MT (vs 12 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**2. J&D Pith Blocks** (Pollachi) — risk 88%
+**2. J&D Pith Blocks** (Pollachi) — risk 82%
    - Why: supplied nothing last quarter after averaging 6 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 2 MT (vs 6 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**3. Siva Fiber Products** (Pollachi) — risk 88%
+**3. Kannamal Fibre** (Pollachi) — risk 82%
    - Why: supplied nothing last quarter after averaging 6 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 2 MT (vs 6 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**4. Vasantha Fibers** (Pollachi) — risk 88%
+**4. Vasantha Fibers** (Pollachi) — risk 82%
    - Why: supplied nothing last quarter after averaging 6 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 2 MT (vs 6 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**5. Kannamal Fibre** (Pollachi) — risk 88%
+**5. Siva Fiber Products** (Pollachi) — risk 82%
    - Why: supplied nothing last quarter after averaging 6 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 2 MT (vs 6 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**6. PKS Coir** (Pollachi) — risk 88%
+**6. PKS Coir** (Pollachi) — risk 82%
    - Why: supplied nothing last quarter after averaging 5 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 1 MT (vs 5 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**7. Sujaatha Exim** (Madurai) — risk 87%
+**7. Sujaatha Exim** (Madurai) — risk 82%
    - Why: supplied nothing last quarter after averaging 8 MT/quarter; we take none of its output — possible competitor capture or pause.
-   - Expected next quarter: 2 MT (vs 8 MT normal).
+   - Expected next quarter: 3 MT (vs 8 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**8. Sai Marketing** (Madurai) — risk 87%
+**8. Sai Marketing** (Madurai) — risk 82%
    - Why: supplied nothing last quarter after averaging 5 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 2 MT (vs 5 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**9. Sun Fiber** (Madurai) — risk 87%
+**9. Sun Fiber** (Madurai) — risk 82%
    - Why: supplied nothing last quarter after averaging 4 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 1 MT (vs 4 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
 
-**10. Karuppusamy Coir Industries** (Madurai) — risk 87%
+**10. MMS Coir** (Madurai) — risk 82%
    - Why: supplied nothing last quarter after averaging 5 MT/quarter; we take none of its output — possible competitor capture or pause.
    - Expected next quarter: 2 MT (vs 5 MT normal).
    - Action: Field visit this week: confirm mill status (closed / seasonal / competitor contract).
@@ -66,11 +66,11 @@ Of 510 active suppliers, **40 are at critical risk** of a sharp supply drop next
 
 ## Monsoon outlook — next 16 days (live forecast)
 
-- **Madurai**: 5.8 mm forecast (normal 37.3 mm, 0.16×) — dry spell — production should run freely.
-- **Peravurani**: 4.5 mm forecast (normal 58.7 mm, 0.08×) — dry spell — production should run freely.
-- **Kangeyam**: 0.7 mm forecast (normal 29.3 mm, 0.02×) — dry spell — production should run freely.
-- **Pollachi**: 0.6 mm forecast (normal 32.0 mm, 0.02×) — dry spell — production should run freely.
-- **Salem**: 0.0 mm forecast (normal 24.0 mm, 0.0×) — dry spell — production should run freely.
+- **Kangeyam**: 26.3 mm forecast (normal 22.2 mm, 1.19×) — near normal.
+- **Peravurani**: 53.3 mm forecast (normal 45.3 mm, 1.18×) — near normal.
+- **Madurai**: 31.2 mm forecast (normal 29.0 mm, 1.08×) — near normal.
+- **Salem**: 9.6 mm forecast (normal 18.2 mm, 0.53×) — dry spell — production should run freely.
+- **Pollachi**: 5.4 mm forecast (normal 25.0 mm, 0.22×) — dry spell — production should run freely.
 
 ---
 *Every flagged item needs an owner, root cause and resolution date. Forecast model: seasonal_naive (WAPE 72.1%).*
